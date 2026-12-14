@@ -1,0 +1,117 @@
+*{
+    margin:0px;
+    box-sizing: border-box;
+}
+
+body{
+    background-color:#12264f
+}
+header{
+    background-color: darkgoldenrod;
+    color: white;
+}
+.headerTitle{
+    padding: 30px
+}
+.header-cont{
+    background-image: url(https://www.creativefabrica.com/wp-content/uploads/2022/05/28/abstract-fun-art-simple-backgrounds-Graphics-31325573-1.jpg);
+    color: black
+}
+.main-cont{
+    display: grid;
+    justify-items: center;
+    grid-template-columns: 1fr;
+    width: 100%;
+    height: 100dvh;
+}
+
+button {
+    border: 1px solid black;
+    border-radius: 5px;
+    padding: 2% 5% 2% 5%;
+    background-color: white;
+    color: black;
+    transition: background-color 1s ease-out 0.25s;
+}
+.sub-cont{
+    display:flex;
+    flex-direction: column;
+
+    width: clamp(190px, 80%, 380px);
+    margin: 20px;
+    height: 500px;
+    padding: 5%;
+
+    font-size: 50%;
+    background-color: white;
+    border: 1px solid black;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+img{
+    align-self: center;
+    object-fit: cover;
+    object-position: center;
+
+    border-radius: 5px;
+    width: 100%;
+    height: 70%;
+    
+    border: 1px solid black;
+    background-color: lightyellow;
+}
+button:hover {
+    background-color: RED;
+    cursor: pointer;
+}
+
+/* NOTE: THE MEDIA QUERIES MOSTLY SHOULD BE FOR CONTAINERS, INDIVIDUAL OBJECTS WILL STAY UNIFORM IN OUR BASE css, UNLESS VERY NECASSARY. sO OBJECTS SHOULDN'T BE FAT AS SHIT */
+
+@media (min-width: 768px)  { 
+    /* md  – tablets */ 
+    .main-cont{
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .sub-cont{
+        font-size: 50%;
+    }
+    .headerTitle{
+        font-size: 20px;
+    }
+}
+@media (min-width: 1024px) {
+     /* lg  – laptops */
+     .main-cont{
+        grid-template-columns: repeat(3, 1fr);
+    }
+    .sub-cont{
+        font-size: 60%;
+    }
+    /* .headerTitle{
+         font-size: 40px
+    } */
+}
+
+@keyframes changeColour {
+  from{
+    height: 50px;
+    width: 50px;;
+    background-color: aqua;
+  }
+  50%{
+    transform: scale(3);
+  }
+  to{
+    width: 50px;
+    height: 50px;
+    background-color: red;
+  }
+}
+
+/* Playfair display font */
+.pd{
+  font-family: "Playfair Display", serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
